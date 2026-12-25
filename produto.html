@@ -1,0 +1,29 @@
+<!DOCTYPE html><html lang="pt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Produto — FOCAL</title><meta name="description" content="FOCAL — óculos inteligentes com assistente, música e tradução. Preços em MT."><link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 fill=%22%230b2422%22/><text x=%2250%22 y=%2268%22 font-size=%2258%22 text-anchor=%22middle%22 fill=%22%23d8b98a%22 font-family=%22Georgia%22>F</text></svg>"><link rel="stylesheet" href="style.css?v=focal1"></head><body><header class="pagina"><button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span class="lens"><i></i></span><span class="b-txt">OLHAR</span></button><div class="logo"><a href="index.html">FOCAL<i>.</i></a></div><div class="hspace"></div></header>
+<nav class="menu" id="menu"><button class="fechar" aria-label="Fechar">✕</button><small>FOCAL · VER · OUVIR · LEMBRAR</small>
+<a href="index.html#loja">Loja</a><a href="index.html#funcoes">Funções</a><a href="index.html#modelos">Modelos</a><a href="conta.html" id="loginBtn">Entrar</a><a href="chat.html">Chat</a><a href="encomenda.html">Encomenda<span id="encCount"></span></a></nav>
+<main class="pagina"><div class="wrap"><div class="prod">
+<div><div class="foto"><img id="foto" alt="Produto FOCAL"></div>
+<div class="thumbs"><button id="t1" class="on"><img id="th1" alt=""></button><button id="t2"><img id="th2" alt=""></button></div></div>
+<div><span class="eyebrow" id="cat"></span><h1 id="nome"></h1><p class="sub" id="cor"></p>
+<p class="preco" id="preco"></p><p id="desc"></p><ul class="specs" id="specs"></ul>
+<label>Lente</label><select id="comp"><option>Clara sem graduação</option><option>Clara com graduação</option><option>Progressiva</option><option>Degradê</option><option>Fotocromática</option></select>
+<label>Armação</label><select id="corSel"><option>Como na foto</option><option>Preto</option><option>Fumo</option><option>Mel</option></select>
+<div style="margin-top:24px;display:flex;align-items:center;flex-wrap:wrap;gap:6px"><span class="qty"><button id="menos">−</button><b id="qtd">1</b><button id="mais">+</button></span>
+<button class="btn" id="add">Adicionar à encomenda</button></div>
+<p class="sub" style="margin-top:18px;font-size:13px">Entrega em todo o país em 2 a 5 dias úteis. Pagamento por M-Pesa e e-Mola ao confirmar a encomenda. Ajuste de armação em 14 dias. Envia a tua receita depois da encomenda, se precisares de graduação.</p>
+</div></div>
+<h2 style="margin-top:64px">Também vais gostar</h2><div class="grid" id="rel"></div>
+</div></main><footer><div class="logo">FOCAL<i>.</i></div><p>Óculos inteligentes feitos para a tua mente<br>Entrega em todo o país · Pagamento M-Pesa e e-Mola</p><div class="flinks"><a href="index.html#loja">Loja</a><a href="conta.html">Conta</a><a href="chat.html">Chat</a><a href="encomenda.html">Encomenda</a><a href="privacidade.html">Privacidade</a><a href="termos.html">Termos</a></div><p>© 2026 FOCAL. Todos os direitos reservados.</p></footer><script src="img-1.js?v=focal1"></script><script src="img-2.js?v=focal1"></script><script src="produtos.js?v=focal1"></script><script src="supabase.js?v=focal1"></script><script src="app.js?v=focal1"></script><script>
+var id=new URLSearchParams(location.search).get('id');
+var p=PRODUTOS.find(x=>x.id===id);if(!p){document.querySelector('main .wrap').innerHTML='<h1>Peça não encontrada</h1><p class="sub">Esta peça já não está na loja.</p><p style="margin-top:20px"><a class="btn" href="index.html#loja">Ver a loja</a></p>';}else{
+document.title=p.nome+' — FOCAL';
+nome.textContent=p.nome;cor.textContent=p.cor;preco.textContent=fmt(p.preco);desc.textContent=p.desc;
+cat.textContent={quadro:'Quadro',costa:'Costa',onda:'Onda',lentes:'Lentes de cor'}[p.cat]||p.cat;
+specs.innerHTML=p.specs.map(s=>'<li>'+s+'</li>').join('');
+foto.src=IMG[p.img];th1.src=IMG[p.img];th2.src=IMG[p.img2];
+t1.onclick=function(){foto.src=IMG[p.img];t1.classList.add('on');t2.classList.remove('on')};
+t2.onclick=function(){foto.src=IMG[p.img2];t2.classList.add('on');t1.classList.remove('on')};
+var q=1;mais.onclick=function(){q++;qtd.textContent=q};menos.onclick=function(){if(q>1)q--;qtd.textContent=q};
+add.onclick=function(){for(var i=0;i<q;i++)adicionar(p.id,comp.value,corSel.value);};
+var rels=PRODUTOS.filter(x=>x.cat===p.cat&&x.id!==p.id);if(rels.length<4)rels=rels.concat(PRODUTOS.filter(x=>x.id!==p.id&&rels.indexOf(x)<0));rel.innerHTML=rels.slice(0,4).map(cardHTML).join('');}
+</script></body></html>
