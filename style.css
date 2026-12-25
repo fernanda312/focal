@@ -333,3 +333,9 @@ h2{font-size:clamp(26px,6.4vw,40px);margin:0 0 22px}
 @keyframes heroMulherEntra{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
 .hero-nome{color:#ffffff;text-shadow:0 2px 26px rgba(0,0,0,.55),0 0 8px rgba(0,0,0,.35)}
 header.home .burger{background:rgba(255,255,255,.88);backdrop-filter:blur(8px);border-radius:999px;padding:7px 14px 7px 10px;box-shadow:0 2px 14px rgba(0,0,0,.08)}
+
+/* ===== focal11: mulher real e natural do Pinterest no hero, sem IA/pintura; óculos bem visíveis, sem zoom ===== */
+.hero-filme{width:100%;max-width:560px;min-height:0;background:#ffffff}
+.hero-filme img{width:100%;height:auto;object-fit:contain}
+.hero-nome{color:#ffffff;text-shadow:0 2px 24px rgba(0,0,0,.65),0 0 10px rgba(0,0,0,.45)}
+.hero-nome{align-items:flex-end;padding-bottom:13%}
