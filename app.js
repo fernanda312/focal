@@ -65,3 +65,17 @@ document.addEventListener('DOMContentLoaded',function(){
  var grelha=document.getElementById('grid'),filtros=document.getElementById('filters');
  if(grelha&&filtros)filtros.addEventListener('click',function(){grelha.classList.add('troca');setTimeout(function(){grelha.classList.remove('troca');},380);});
 });
+
+/* focal6 — vídeo de fundo (todo o site menos o hero): arranca sozinho, abranda, pausa com o menu aberto */
+document.addEventListener('DOMContentLoaded',function(){
+ var fv=document.getElementById('fundoVideo');
+ if(!fv||!window.FUNDO)return;
+ fv.poster=window.FUNDO.poster;fv.src=window.FUNDO.video;fv.playbackRate=.75;
+ var tocar=function(){fv.play().catch(function(){});};
+ tocar();
+ document.addEventListener('visibilitychange',function(){if(document.hidden)fv.pause();else tocar();});
+ var b=document.getElementById('burger');
+ if(b)b.addEventListener('click',function(){setTimeout(function(){if(document.body.classList.contains('menu-aberto'))fv.pause();else tocar();},60);});
+ var m=document.getElementById('menu');
+ if(m){var obs=new MutationObserver(function(){if(m.classList.contains('open'))fv.pause();else tocar();});obs.observe(m,{attributes:true,attributeFilter:['class']});}
+});

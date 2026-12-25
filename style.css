@@ -236,3 +236,33 @@ footer .grande.in{animation:letras 2.6s cubic-bezier(.2,.8,.2,1) both}
 @media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 html,body{overflow-x:clip}
 .marquee{max-width:100vw}
+
+/* ===== focal6: vídeo de fundo em todo o site, menos no hero ===== */
+body{background:#ffffff}
+.fundo-video{position:fixed;inset:0;z-index:0;overflow:hidden;background:#ffffff;pointer-events:none}
+.fundo-video video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 22%;filter:saturate(.92) brightness(1.06)}
+.fundo-veu{position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,255,255,.86),rgba(255,255,255,.80) 42%,rgba(255,255,255,.88));backdrop-filter:blur(1.5px)}
+/* conteúdo acima do fundo; hero e menu opacos por cima dele */
+header{z-index:60}
+.menu{z-index:70;background:#ffffff}
+.hero{position:relative;z-index:2;background:#ffffff}
+.hero-palavras,.marquee{position:relative;z-index:2;background:#ffffff}
+section,main.pagina,footer{position:relative;z-index:1;background:transparent}
+.filme,.lentes,.news{background:transparent}
+footer{background:rgba(255,255,255,.66);backdrop-filter:blur(10px)}
+/* cartões e superfícies em vidro branco: o filme passa atrás, a leitura fica perfeita */
+.card,.modelo,.lente-stage,.chatbox{background:rgba(255,255,255,.88);backdrop-filter:blur(10px);box-shadow:0 14px 34px rgba(20,19,16,.06)}
+.cardimg,.modelo .ph,.prod .foto,.thumbs button{background:rgba(255,255,255,.92)}
+.spec{background:rgba(255,255,255,.82);backdrop-filter:blur(8px)}
+.spec:hover{background:rgba(255,255,255,.94)}
+input,select,textarea{background:rgba(255,255,255,.92)}
+.qty{background:rgba(255,255,255,.88)}
+.bubble.q{background:rgba(255,255,255,.9)}
+.frase img{background:rgba(255,255,255,.9)}
+.vcard video,.vcard img{background:rgba(255,255,255,.9)}
+.func .corpo img{background:rgba(255,255,255,.9)}
+.filters button{background:rgba(255,255,255,.72);backdrop-filter:blur(8px)}
+.filters button.on{background:var(--ink)}
+.btn.ghost{background:rgba(255,255,255,.72);backdrop-filter:blur(8px)}
+.btn.ghost:hover{background:var(--acc);color:#fff}
+@media(prefers-reduced-motion:reduce){.fundo-video video{display:none}}
