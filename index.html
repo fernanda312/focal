@@ -2,7 +2,7 @@
 <title>FOCAL — Óculos inteligentes feitos para a tua mente</title>
 <meta name="description" content="FOCAL — óculos inteligentes que tocam música, respondem, traduzem e lembram. Lentes com ou sem graduação. Preços em MT.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 fill=%22%230b2422%22/><text x=%2250%22 y=%2268%22 font-size=%2258%22 text-anchor=%22middle%22 fill=%22%23d8b98a%22 font-family=%22Georgia%22>F</text></svg>">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Inter:wght@400;600;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css?v=focal2"></head><body>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Inter:wght@400;600;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css?v=focal3"></head><body>
 <header class="home"><button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span class="lens"><i></i></span><span class="b-txt">OLHAR</span></button>
 <div class="logo"><a href="index.html">FOCAL<i>.</i></a></div><div class="hspace"></div></header>
 <nav class="menu" id="menu"><button class="fechar" aria-label="Fechar">✕</button><small>FOCAL · VER · OUVIR · LEMBRAR</small>
@@ -102,13 +102,12 @@
 <div class="flinks"><a href="#modelos">Modelos</a><a href="#loja">Loja</a><a href="conta.html">Conta</a><a href="chat.html">Chat</a><a href="encomenda.html">Encomenda</a><a href="privacidade.html">Privacidade</a><a href="termos.html">Termos</a></div>
 <p>© 2026 FOCAL. Todos os direitos reservados.</p></footer>
 
-<script src="media.js?v=focal2"></script><script src="img-1.js?v=focal2"></script><script src="img-2.js?v=focal2"></script>
-<script src="produtos.js?v=focal2"></script><script src="supabase.js?v=focal2"></script><script src="app.js?v=focal2"></script>
+<script src="media.js?v=focal3"></script><script src="img-1.js?v=focal3"></script><script src="img-2.js?v=focal3"></script>
+<script src="produtos.js?v=focal3"></script><script src="supabase.js?v=focal3"></script><script src="app.js?v=focal3"></script>
 <script>
 document.body.style.backgroundImage='url('+PIN.grad+')';
-heroImg.src=PIN.hero;heroImgB.src=PIN.heroB;vid1.src=PIN.v1;vid2.src=PIN.v2;vidImg.src=PIN.heroB;
+heroImg.src=PIN.hero;heroImgB.src=PIN.heroB;vid1.src=PIN.v1;vid2.src=PIN.v2;vidImg.src=PIN.heroC;
 var hb=false;setInterval(function(){hb=!hb;heroImgB.style.opacity=hb?1:0;},5200);
-addEventListener('scroll',function(){var y=scrollY;if(y<innerHeight){heroImg.style.transform='translateY('+(y*.18)+'px) scale(1.06)';heroImgB.style.transform='translateY('+(y*.18)+'px) scale(1.06)';}},{passive:true});
 var modelos=['quadro-fumo','costa-mel','onda-preto'];
 railModelos.innerHTML=modelos.map(function(id){var p=PRODUTOS.find(x=>x.id===id);
 return '<article class="modelo"><a class="ph" href="produto.html?id='+p.id+'"><img src="'+IMG[p.img]+'" alt="'+p.nome+'"></a><div class="info"><h3>'+p.nome+'</h3><p>'+p.cor+' · unissexo</p><div class="row"><b>desde '+fmt(p.preco)+'</b><a class="btn small" href="produto.html?id='+p.id+'">Ver</a></div></div></article>';}).join('');
@@ -117,4 +116,4 @@ render('todos');
 filters.querySelectorAll('button').forEach(function(b){b.onclick=function(){filters.querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');render(b.dataset.f);};});
 swatches.querySelectorAll('button').forEach(function(b,i){if(i===0)b.classList.add('on');b.onclick=function(){swatches.querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');lenteImg.style.opacity=0;setTimeout(function(){lenteImg.src=IMG[b.dataset.lente];lenteNome.textContent=b.dataset.nome;lenteImg.style.opacity=1;},220);};});
 newsForm.onsubmit=function(e){e.preventDefault();var em=new FormData(newsForm).get('email');if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)){newsMsg.textContent='Escreve um e-mail válido.';return;}newsMsg.textContent='Obrigado. Vais receber as novidades da FOCAL.';newsForm.reset();};
-</script><script src="grad.js?v=focal2"></script></body></html>
+</script><script src="grad.js?v=focal3"></script></body></html>

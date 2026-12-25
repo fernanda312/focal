@@ -121,7 +121,7 @@ main.pagina{padding:36px 0 70px;min-height:60vh}
 
 header.home:not(.solid) .logo{color:var(--cream)}
 
-/* focal2 — degradê de amor, hero Pinterest, vídeos */
+/* focal3 — degradê de amor, hero Pinterest, vídeos */
 body{font-family:'Fraunces',Georgia,serif;background-color:#1a0d02;background-size:cover;background-position:center;background-attachment:fixed;color:#fff7ec}
 .sub,.func p,.modelo p,.cardinfo p,.step p,.specs,footer p{font-family:'Inter',Helvetica,Arial,sans-serif;color:rgba(255,244,230,.86)}
 .eyebrow{color:#ffd9a8;font-family:'Inter',sans-serif;font-weight:800}
@@ -166,3 +166,17 @@ input,select,textarea{background:rgba(255,250,242,.96);color:#2a1200;font-family
 .hero img{animation:none;object-fit:cover}
 #heroImg{object-position:center 12%}
 #heroImgB{opacity:0;object-position:center 20%}
+
+/* focal3 — sem IA, sem zoom: imagem inteira em todo o site */
+.hero{background:#0d0500}
+.hero img,#heroImg,#heroImgB{object-fit:contain!important;object-position:center!important;transform:none!important;animation:none!important}
+.modelo .ph img,.cardimg img{width:100%!important;max-width:100%!important;height:100%;object-fit:contain!important}
+.card:hover .cardimg img{transform:none!important}
+.func img{object-fit:contain!important;background:rgba(255,247,236,.94)}
+.split .ph{background:#0d0500}
+.split .ph img{object-fit:contain!important;aspect-ratio:auto;height:auto}
+.thumbs img{object-fit:contain!important}
+.vcard video,.vcard img{object-fit:contain!important;background:#0d0500}
+.prod .foto img,.lente-stage img{object-fit:contain!important}
+.rv{transform:translateY(34px)}
+.swatches button.on{transform:none}
