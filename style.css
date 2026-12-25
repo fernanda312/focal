@@ -326,3 +326,10 @@ h2{font-size:clamp(26px,6.4vw,40px);margin:0 0 22px}
 .specs-linha{text-align:center;color:var(--mut);font-size:14px;letter-spacing:.08em;margin:34px 0 0}
 #modelos{padding-top:46px}
 #railModelos{margin-top:4px}
+
+/* ===== focal10: hero com linda mulher negra de óculos, foto real do Pinterest, sem IA, sem zoom; nome animado no meio ===== */
+.hero-filme{position:relative;margin:0 auto;max-width:560px;overflow:hidden;background:#ffffff}
+.hero-filme img{width:100%;height:auto;display:block;object-fit:contain;animation:heroMulherEntra 1.5s cubic-bezier(.2,.8,.2,1) both}
+@keyframes heroMulherEntra{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.hero-nome{color:#ffffff;text-shadow:0 2px 26px rgba(0,0,0,.55),0 0 8px rgba(0,0,0,.35)}
+header.home .burger{background:rgba(255,255,255,.88);backdrop-filter:blur(8px);border-radius:999px;padding:7px 14px 7px 10px;box-shadow:0 2px 14px rgba(0,0,0,.08)}

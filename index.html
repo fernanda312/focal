@@ -2,13 +2,13 @@
 <title>FOCAL — Óculos inteligentes feitos para a tua mente</title>
 <meta name="description" content="FOCAL — óculos inteligentes que tocam música, respondem, traduzem e lembram. Lentes com ou sem graduação. Preços em MT.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 fill=%22%23141310%22/><text x=%2250%22 y=%2268%22 font-size=%2258%22 text-anchor=%22middle%22 fill=%22%23f3efe8%22 font-family=%22Helvetica%22>F</text></svg>">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css?v=focal9"></head><body>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css?v=focal10"></head><body>
 <header class="home"><button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span class="lentes-menu" aria-hidden="true"><i></i><b></b><i></i></span><span class="burger-txt">Menu</span></button></header>
 <nav class="menu" id="menu"><button class="fechar" aria-label="Fechar">✕</button><div class="menu-arte" aria-hidden="true"><span></span><b></b><span></span></div><small>FOCAL</small>
 <a href="#modelos">Modelos</a><a href="#lentes">Lentes</a><a href="#loja">Loja</a><a href="conta.html">Conta</a><a href="chat.html">Chat</a><a href="encomenda.html">Encomenda<span id="encCount"></span></a></nav>
 
 <div class="hero">
-<figure class="hero-filme"><video id="heroVideo" muted loop playsinline autoplay preload="auto" aria-label="Filme de publicidade FOCAL: modelo com óculos de sol junto a arquitetura branca"></video></figure>
+<figure class="hero-filme"><img id="heroMulher" alt="Linda mulher negra elegante com óculos FOCAL"></figure>
 <h1 class="hero-nome" aria-label="FOCAL"><span>F</span><span>O</span><span>C</span><span>A</span><span>L</span></h1>
 </div>
 
@@ -44,10 +44,10 @@
 <footer><div class="flinks"><a href="#modelos">Modelos</a><a href="#loja">Loja</a><a href="conta.html">Conta</a><a href="chat.html">Chat</a><a href="encomenda.html">Encomenda</a><a href="privacidade.html">Privacidade</a><a href="termos.html">Termos</a></div>
 <p>Pagamento M-Pesa e e-Mola</p><div class="grande">FOCAL</div><p>© 2026 FOCAL</p></footer>
 
-<script src="media.js?v=focal9"></script><script src="img-1.js?v=focal9"></script><script src="img-2.js?v=focal9"></script>
-<script src="produtos.js?v=focal9"></script><script src="supabase.js?v=focal9"></script><script src="app.js?v=focal9"></script>
+<script src="media.js?v=focal10"></script><script src="img-1.js?v=focal10"></script><script src="img-2.js?v=focal10"></script>
+<script src="produtos.js?v=focal10"></script><script src="supabase.js?v=focal10"></script><script src="app.js?v=focal10"></script>
 <script>
-heroVideo.poster=PIN.heroPoster;heroVideo.src=PIN.heroVideo;heroVideo.play().catch(function(){});filmeImg.src=PIN.ad1;vidImg.src=PIN.ad3;testi1.src=PIN.ad2;testi2.src=PIN.ad4;
+heroMulher.src=PIN.heroMulher;filmeImg.src=PIN.ad1;vidImg.src=PIN.ad3;testi1.src=PIN.ad2;testi2.src=PIN.ad4;
 var modelos=['quadro-fumo','costa-mel','onda-preto'];
 railModelos.innerHTML=modelos.map(function(id){var p=PRODUTOS.find(x=>x.id===id);
 return '<article class="modelo"><a class="ph" href="produto.html?id='+p.id+'"><img src="'+IMG[p.img]+'" alt="'+p.nome+'"></a><div class="info"><h3>'+p.nome+'</h3><p>'+p.cor+' · unissexo</p><div class="row"><b>desde '+fmt(p.preco)+'</b><a class="btn small" href="produto.html?id='+p.id+'">Ver</a></div></div></article>';}).join('');
