@@ -344,3 +344,9 @@ header.home .burger{background:rgba(255,255,255,.88);backdrop-filter:blur(8px);b
 .hero-nome{color:#141310;text-shadow:0 2px 22px rgba(255,255,255,.95),0 0 6px rgba(255,255,255,.9)}
 .visual .vcard{opacity:1;transform:none}
 .visual .vcard img{width:100%;height:auto;aspect-ratio:auto;object-fit:contain;display:block}
+
+/* ===== focal13: escrita centrada, logo exatamente no meio do hero; ativação ponta a ponta ===== */
+.hero-nome{align-items:center;justify-content:center;padding:0;text-align:center;width:100%}
+section h2,section .sub,.lentes h2,.lentes .sub,#loja h2,#modelos h2,footer{text-align:center}
+section .sub{margin-left:auto;margin-right:auto}
+.filters,#swatches{justify-content:center}
