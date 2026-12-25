@@ -339,3 +339,8 @@ header.home .burger{background:rgba(255,255,255,.88);backdrop-filter:blur(8px);b
 .hero-filme img{width:100%;height:auto;object-fit:contain}
 .hero-nome{color:#ffffff;text-shadow:0 2px 24px rgba(0,0,0,.65),0 0 10px rgba(0,0,0,.45)}
 .hero-nome{align-items:flex-end;padding-bottom:13%}
+
+/* ===== focal12: hero com vídeo como estava (focal9), sem mexer; imagens só no vazio ao arrastar ===== */
+.hero-nome{color:#141310;text-shadow:0 2px 22px rgba(255,255,255,.95),0 0 6px rgba(255,255,255,.9)}
+.visual .vcard{opacity:1;transform:none}
+.visual .vcard img{width:100%;height:auto;aspect-ratio:auto;object-fit:contain;display:block}
