@@ -266,3 +266,13 @@ input,select,textarea{background:rgba(255,255,255,.92)}
 .btn.ghost{background:rgba(255,255,255,.72);backdrop-filter:blur(8px)}
 .btn.ghost:hover{background:var(--acc);color:#fff}
 @media(prefers-reduced-motion:reduce){.fundo-video video{display:none}}
+
+/* ===== focal7: vídeo degradê branco/preto de fundo, todo o site menos o hero ===== */
+.fundo-video video{object-position:center;filter:none}
+.fundo-veu{background:linear-gradient(180deg,rgba(255,255,255,.54),rgba(255,255,255,.44) 45%,rgba(255,255,255,.58));backdrop-filter:none}
+/* escritas sempre legíveis sobre o degradê */
+:root{--mut:#3a3a3a}
+section .sub,.frase .dim,.dia-linha p,.func .corpo,.step p{text-shadow:0 1px 12px rgba(255,255,255,.95),0 0 3px rgba(255,255,255,.9)}
+section h2,section h3,.frase p,.dia li,.func button,.news p,.eyebrow{text-shadow:0 1px 14px rgba(255,255,255,.95),0 0 3px rgba(255,255,255,.9)}
+.card,.modelo,.lente-stage,.chatbox{background:rgba(255,255,255,.90)}
+footer{background:rgba(255,255,255,.78)}

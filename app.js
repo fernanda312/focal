@@ -66,11 +66,11 @@ document.addEventListener('DOMContentLoaded',function(){
  if(grelha&&filtros)filtros.addEventListener('click',function(){grelha.classList.add('troca');setTimeout(function(){grelha.classList.remove('troca');},380);});
 });
 
-/* focal6 — vídeo de fundo (todo o site menos o hero): arranca sozinho, abranda, pausa com o menu aberto */
+/* focal7 — vídeo degradê branco/preto de fundo (todo o site menos o hero): arranca sozinho, abranda, pausa com o menu aberto */
 document.addEventListener('DOMContentLoaded',function(){
  var fv=document.getElementById('fundoVideo');
  if(!fv||!window.FUNDO)return;
- fv.poster=window.FUNDO.poster;fv.src=window.FUNDO.video;fv.playbackRate=.75;
+ fv.poster=window.FUNDO.poster;fv.src=window.FUNDO.video;fv.playbackRate=.9;
  var tocar=function(){fv.play().catch(function(){});};
  tocar();
  document.addEventListener('visibilitychange',function(){if(document.hidden)fv.pause();else tocar();});
