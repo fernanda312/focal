@@ -16,7 +16,7 @@ function cardHTML(p){return '<article class="card rv in"><a class="cardimg" href
 
 document.addEventListener('DOMContentLoaded',function(){
  var b=document.getElementById('burger'),m=document.getElementById('menu');
- if(b&&m){var fecharMenu=function(){m.classList.remove('open');b.setAttribute('aria-expanded','false')};b.onclick=function(){m.classList.add('open');b.setAttribute('aria-expanded','true')};m.querySelector('.fechar').onclick=fecharMenu;m.querySelectorAll('a').forEach(function(a){a.onclick=fecharMenu});addEventListener('keydown',function(e){if(e.key==='Escape')fecharMenu()});}
+ if(b&&m){var fecharMenu=function(){m.classList.remove('open');document.body.classList.remove('menu-aberto');b.setAttribute('aria-expanded','false')};b.onclick=function(){m.classList.add('open');document.body.classList.add('menu-aberto');b.setAttribute('aria-expanded','true')};m.querySelector('.fechar').onclick=fecharMenu;m.querySelectorAll('a').forEach(function(a){a.onclick=fecharMenu});addEventListener('keydown',function(e){if(e.key==='Escape')fecharMenu()});}
  var slides=document.querySelectorAll('.hero .slide'),i=0;
  if(slides.length>1)setInterval(function(){slides[i].classList.remove('on');i=(i+1)%slides.length;slides[i].classList.add('on');},4200);
  document.querySelectorAll('.rail').forEach(function(r){
@@ -27,4 +27,41 @@ document.addEventListener('DOMContentLoaded',function(){
  });
  document.querySelectorAll('[data-img]').forEach(function(e){e.src=(window.IMG||{})[e.dataset.img]||'';});
  var hv=document.getElementById('heroVideo');if(hv&&window.HERO_VIDEO){hv.poster=(window.IMG||{}).heroPoster||'';hv.src=window.HERO_VIDEO;hv.play().catch(function(){});}
+});
+
+/* focal5 — palavras do hero, parallax suave, progresso, títulos por palavra, variantes de entrada */
+document.addEventListener('DOMContentLoaded',function(){
+ var palavras=document.querySelectorAll('.hero-palavras .palavra'),pi=0;
+ if(palavras.length>1)setInterval(function(){var atual=palavras[pi];atual.classList.remove('on');atual.classList.add('sai');pi=(pi+1)%palavras.length;palavras[pi].classList.remove('sai');palavras[pi].classList.add('on');setTimeout(function(){atual.classList.remove('sai')},850);},2400);
+ var barra=document.createElement('div');barra.id='progresso';document.body.appendChild(barra);
+ var filme=document.querySelector('.hero-filme video');
+ addEventListener('scroll',function(){
+   var max=document.documentElement.scrollHeight-innerHeight;
+   barra.style.width=(max>0?(scrollY/max*100):0)+'%';
+   if(filme&&scrollY<innerHeight)filme.style.transform='translateY('+(scrollY*.06)+'px)';
+ },{passive:true});
+ document.querySelectorAll('h2,.frase').forEach(function(el){
+   var atraso=0;
+   [...el.childNodes].forEach(function(n){
+     if(n.nodeType!==3)return;
+     var frag=document.createDocumentFragment();
+     n.textContent.split(/(\s+)/).forEach(function(parte){
+       if(!parte)return;
+       if(/^\s+$/.test(parte)){frag.appendChild(document.createTextNode(' '));return;}
+       var sp=document.createElement('span');sp.className='w';sp.textContent=parte;sp.style.transitionDelay=(atraso*70)+'ms';atraso++;frag.appendChild(sp);
+     });
+     el.replaceChild(frag,n);
+   });
+ });
+ var io2=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io2.unobserve(e.target);}});},{threshold:.15});
+ document.querySelectorAll('h2,.frase,footer .grande').forEach(function(e){io2.observe(e);});
+ document.querySelectorAll('.rv').forEach(function(e,i){
+   if(e.classList.contains('vcard')||e.classList.contains('testi'))e.classList.add('cortina');
+   else if(i%3===1)e.classList.add('esq');else if(i%3===2)e.classList.add('dir');
+   io2.observe(e);
+ });
+ var fv=document.getElementById('filmeVideo');
+ if(fv){fv.playbackRate=.8;fv.addEventListener('loadedmetadata',function(){try{fv.currentTime=2.6;}catch(e){}});fv.addEventListener('timeupdate',function(){if(fv.currentTime>6.4)fv.currentTime=2.6;});}
+ var grelha=document.getElementById('grid'),filtros=document.getElementById('filters');
+ if(grelha&&filtros)filtros.addEventListener('click',function(){grelha.classList.add('troca');setTimeout(function(){grelha.classList.remove('troca');},380);});
 });
