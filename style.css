@@ -276,3 +276,32 @@ section .sub,.frase .dim,.dia-linha p,.func .corpo,.step p{text-shadow:0 1px 12p
 section h2,section h3,.frase p,.dia li,.func button,.news p,.eyebrow{text-shadow:0 1px 14px rgba(255,255,255,.95),0 0 3px rgba(255,255,255,.9)}
 .card,.modelo,.lente-stage,.chatbox{background:rgba(255,255,255,.90)}
 footer{background:rgba(255,255,255,.78)}
+
+/* ===== focal8: branco puro de volta; só degradê rosa escuro em algumas partes, sem bordas; topo do hero também ===== */
+body{background:#ffffff}
+.fundo-video{display:none!important}
+:root{--mut:#55504c}
+header.home{background:linear-gradient(180deg,rgba(122,18,55,.42),rgba(122,18,55,.16) 58%,rgba(255,255,255,0));backdrop-filter:none;box-shadow:none;border:0}
+header.home.solid{background:rgba(255,255,255,.94);backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line)}
+header.pagina{background:linear-gradient(180deg,rgba(122,18,55,.16),rgba(255,255,255,.92) 78%);backdrop-filter:blur(10px)}
+.hero{position:relative;background:
+ radial-gradient(120% 46% at 8% -8%,rgba(122,18,55,.52),rgba(154,32,72,.24) 38%,rgba(255,255,255,0) 72%),
+ radial-gradient(105% 42% at 96% -10%,rgba(84,10,38,.46),rgba(140,24,63,.20) 42%,rgba(255,255,255,0) 74%),
+ linear-gradient(180deg,rgba(122,18,55,.14),#ffffff 34%)}
+.hero-palavras,.marquee{background:#ffffff}
+.marquee{border-bottom:0}
+/* algumas partes do fundo: rosa escuro a nascer e a morrer no branco, sem linhas nem bordas */
+section,main.pagina,footer{position:relative;background:#ffffff}
+section:nth-of-type(2){background:radial-gradient(95% 58% at 104% 8%,rgba(122,18,55,.30),rgba(154,32,72,.12) 42%,rgba(255,255,255,0) 74%),#ffffff}
+.lentes{background:radial-gradient(100% 62% at -8% 18%,rgba(122,18,55,.34),rgba(154,32,72,.13) 44%,rgba(255,255,255,0) 76%),#ffffff}
+#loja{background:radial-gradient(105% 48% at 108% 4%,rgba(84,10,38,.28),rgba(140,24,63,.11) 44%,rgba(255,255,255,0) 76%),#ffffff}
+.news{background:radial-gradient(110% 78% at 50% 118%,rgba(122,18,55,.36),rgba(154,32,72,.14) 46%,rgba(255,255,255,0) 78%),#ffffff}
+footer{background:radial-gradient(115% 72% at 50% 122%,rgba(84,10,38,.30),rgba(140,24,63,.12) 48%,rgba(255,255,255,0) 80%),#ffffff;border-top:0;backdrop-filter:none}
+main.pagina{background:radial-gradient(100% 42% at 104% -4%,rgba(122,18,55,.26),rgba(154,32,72,.10) 44%,rgba(255,255,255,0) 76%),#ffffff}
+.card,.modelo,.lente-stage,.chatbox{background:#ffffff;backdrop-filter:none}
+.cardimg,.modelo .ph,.prod .foto,.thumbs button{background:#ffffff}
+.spec{background:#ffffff;backdrop-filter:none}
+.spec:hover{background:#fff7fa}
+input,select,textarea,.qty,.bubble.q,.frase img,.vcard video,.vcard img,.func .corpo img{background:#ffffff}
+.filters button,.btn.ghost{background:rgba(255,255,255,.86);backdrop-filter:none}
+section .sub,.frase .dim,.dia-linha p,.func .corpo,.step p,section h2,section h3,.frase p,.dia li,.func button,.news p,.eyebrow{text-shadow:none}
