@@ -120,3 +120,49 @@ main.pagina{padding:36px 0 70px;min-height:60vh}
 @media(min-width:760px){.grid{grid-template-columns:repeat(3,1fr)}.split{grid-template-columns:1fr 1fr}.prod{grid-template-columns:1.1fr 1fr}.funcs{grid-template-columns:1fr 1fr}.func:nth-child(even),.func:nth-child(odd){margin:0}.modelo{flex-basis:340px}.hero img{object-position:center 30%}}
 
 header.home:not(.solid) .logo{color:var(--cream)}
+
+/* focal2 — degradê de amor, hero Pinterest, vídeos */
+body{font-family:'Fraunces',Georgia,serif;background-color:#1a0d02;background-size:cover;background-position:center;background-attachment:fixed;color:#fff7ec}
+.sub,.func p,.modelo p,.cardinfo p,.step p,.specs,footer p{font-family:'Inter',Helvetica,Arial,sans-serif;color:rgba(255,244,230,.86)}
+.eyebrow{color:#ffd9a8;font-family:'Inter',sans-serif;font-weight:800}
+h1 em,h2 em{color:#ffe3bd;font-style:italic}
+header.solid{background:rgba(20,8,0,.55);backdrop-filter:blur(14px);box-shadow:none;color:#fff7ec}
+.burger{background:rgba(10,4,0,.72);color:#fff7ec;border:1px solid rgba(255,220,180,.5)}
+.burger .lens{border-color:#ffb066}.burger .lens i{background:#ffb066}
+.menu{background:radial-gradient(circle at 18% 12%,#7a2d00,#140700 65%)}
+.hero{background:#000}
+.hero img{position:absolute;inset:0;object-position:center 18%;transition:opacity 1.6s ease;will-change:transform}
+#heroImgB{opacity:0}
+.hero-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.28),transparent 30%,transparent 62%,rgba(20,7,0,.72));z-index:1}
+.hero-name{position:absolute;z-index:2;left:0;right:0;bottom:9%;text-align:center;font-size:clamp(44px,14vw,110px);letter-spacing:.34em;text-indent:.34em;font-weight:300;color:#fff;text-shadow:0 10px 40px rgba(0,0,0,.55);animation:heroName 2.2s cubic-bezier(.2,.8,.2,1) both}
+@keyframes heroName{from{opacity:0;letter-spacing:.7em;transform:translateY(30px)}to{opacity:1;letter-spacing:.34em;transform:none}}
+.btn{background:#fff7ec;color:#2a1200;border-color:#fff7ec;font-family:'Inter',sans-serif}
+.btn:hover{background:#ffb066}
+.btn.ghost{background:transparent;color:#fff7ec;border-color:rgba(255,240,220,.7)}
+.marquee{border-color:rgba(255,230,200,.35);color:#fff3e2}
+.dia{background:transparent}
+.bubble.q{background:rgba(12,5,0,.78);color:#fff7ec;backdrop-filter:blur(8px)}
+.bubble.a{background:rgba(255,247,236,.92);color:#331803}
+.bubble b{color:#c45a00}
+.modelo,.card,.func{background:rgba(18,7,0,.62);color:#fff7ec;backdrop-filter:blur(12px);box-shadow:0 24px 50px rgba(0,0,0,.35);border:1px solid rgba(255,220,180,.22)}
+.modelo .ph,.cardimg,.prod .foto,.thumbs button{background:rgba(255,247,236,.94)}
+.lentes{background:transparent;color:#fff7ec}
+.lente-stage{background:rgba(12,5,0,.55);backdrop-filter:blur(10px)}
+.step{border-color:rgba(255,230,200,.3)}.step p strong{color:#fff7ec;font-family:'Fraunces',serif}
+.filters button{border-color:rgba(255,240,220,.65);color:#fff7ec;font-family:'Inter',sans-serif}
+.filters button.on{background:#fff7ec;color:#2a1200}
+footer{background:rgba(10,4,0,.72);backdrop-filter:blur(12px)}
+input,select,textarea{background:rgba(255,250,242,.96);color:#2a1200;font-family:'Inter',sans-serif}
+.line{border-color:rgba(255,230,200,.3)}
+.videos{padding:56px 0 10px}
+.vrail{display:flex;gap:16px;overflow-x:auto;padding:10px 20px 26px;scroll-snap-type:x mandatory;scrollbar-width:none}
+.vrail::-webkit-scrollbar{display:none}
+.vcard{flex:0 0 72%;max-width:320px;scroll-snap-align:center;border-radius:28px;overflow:hidden;background:rgba(12,5,0,.6);border:1px solid rgba(255,220,180,.25);box-shadow:0 26px 54px rgba(0,0,0,.4)}
+.vcard video,.vcard img{width:100%;aspect-ratio:9/13;object-fit:cover;display:block}
+.vcard figcaption{padding:14px 18px;font-size:19px;font-style:italic;color:#ffe9cf}
+.rv{transform:translateY(34px) scale(.985);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}
+.card,.modelo,.func,.vcard{transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.card:hover,.modelo:hover,.vcard:hover{transform:translateY(-6px)}
+.hero img{animation:none;object-fit:cover}
+#heroImg{object-position:center 12%}
+#heroImgB{opacity:0;object-position:center 20%}
