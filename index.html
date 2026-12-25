@@ -2,50 +2,34 @@
 <title>FOCAL — Óculos inteligentes feitos para a tua mente</title>
 <meta name="description" content="FOCAL — óculos inteligentes que tocam música, respondem, traduzem e lembram. Lentes com ou sem graduação. Preços em MT.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 fill=%22%23141310%22/><text x=%2250%22 y=%2268%22 font-size=%2258%22 text-anchor=%22middle%22 fill=%22%23f3efe8%22 font-family=%22Helvetica%22>F</text></svg>">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css?v=focal8"></head><body>
-<header class="home"><button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span class="lentes-menu" aria-hidden="true"><i></i><b></b><i></i></span><span class="burger-txt">Menu</span></button>
-<div class="logo"><a href="index.html">FOCAL</a></div><a class="hconta" href="conta.html" id="loginBtn">Entrar</a></header>
-<nav class="menu" id="menu"><button class="fechar" aria-label="Fechar">✕</button><div class="menu-arte" aria-hidden="true"><span></span><b></b><span></span></div><small>FOCAL — FEITOS PARA A TUA MENTE</small>
-<a href="#modelos">Modelos</a><a href="#funcoes">Funções</a><a href="#loja">Loja</a><a href="conta.html">Conta</a><a href="chat.html">Chat</a><a href="encomenda.html">Encomenda<span id="encCount"></span></a></nav>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css?v=focal9"></head><body>
+<header class="home"><button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span class="lentes-menu" aria-hidden="true"><i></i><b></b><i></i></span><span class="burger-txt">Menu</span></button></header>
+<nav class="menu" id="menu"><button class="fechar" aria-label="Fechar">✕</button><div class="menu-arte" aria-hidden="true"><span></span><b></b><span></span></div><small>FOCAL</small>
+<a href="#modelos">Modelos</a><a href="#lentes">Lentes</a><a href="#loja">Loja</a><a href="conta.html">Conta</a><a href="chat.html">Chat</a><a href="encomenda.html">Encomenda<span id="encCount"></span></a></nav>
 
 <div class="hero">
 <figure class="hero-filme"><video id="heroVideo" muted loop playsinline autoplay preload="auto" aria-label="Filme de publicidade FOCAL: modelo com óculos de sol junto a arquitetura branca"></video></figure>
-<div class="hero-palavras" aria-live="off"><span class="palavra on">Olha em frente.</span><span class="palavra">Ouve o mundo.</span><span class="palavra">Lembra tudo.</span><span class="palavra marca">FOCAL</span></div>
-<div class="hero-linha" aria-hidden="true"><i></i></div>
+<h1 class="hero-nome" aria-label="FOCAL"><span>F</span><span>O</span><span>C</span><span>A</span><span>L</span></h1>
 </div>
-<div class="marquee" aria-hidden="true"><div class="marquee-trilho"><span>Ver</span><i>·</i><span>Ouvir</span><i>·</i><span>Traduzir</span><i>·</i><span>Lembrar</span><i>·</i><span>FOCAL</span><i>·</i><span>Ver</span><i>·</i><span>Ouvir</span><i>·</i><span>Traduzir</span><i>·</i><span>Lembrar</span><i>·</i><span>FOCAL</span><i>·</i></div></div>
 
-<section><div class="wrap">
-<p class="frase rv">A FOCAL integra-se <img data-img="quadroFumo" alt="Óculos FOCAL"> sem esforço na tua vida. Materiais premium, feitos para a tua graduação, <span class="dim">sem comprometer o estilo nem a privacidade.</span></p>
-<p class="rv" style="margin-top:36px"><a class="btn" href="#loja">Ver modelos e preços</a></p>
+<section id="modelos"><div class="wrap"><h2 class="rv">Modelos</h2></div>
+<div class="rail" id="railModelos"></div></section>
+
+<section class="visual"><div class="vrail">
+<figure class="vcard rv"><img id="filmeImg" alt="Mulher negra elegante com óculos FOCAL"></figure>
+<figure class="vcard rv"><img id="vidImg" alt="Mulher negra com óculos FOCAL"></figure>
+<figure class="vcard rv"><img id="testi1" alt="Mulher negra de perfil com óculos FOCAL"></figure>
+<figure class="vcard rv"><img id="testi2" alt="Mulher negra sorrindo com óculos FOCAL"></figure>
 </div></section>
 
-<section class="filme"><div class="wrap">
-<span class="eyebrow rv">Vê como se usa</span><h2 class="rv">Os óculos,<br>em movimento.</h2>
-<p class="sub rv">Inteligência discreta na haste. Estilo que se vê, tecnologia que não se nota.</p></div>
-<div class="vrail">
-<figure class="vcard rv"><video id="filmeVideo" muted loop playsinline autoplay preload="metadata"></video><figcaption>Presença</figcaption></figure>
-<figure class="vcard rv"><img id="filmeImg" alt="Fotografia de publicidade: mulher negra elegante com óculos FOCAL"><figcaption>Estilo</figcaption></figure>
-<figure class="vcard rv"><img id="vidImg" alt="Fotografia de publicidade: mulher negra com óculos FOCAL"><figcaption>Atitude</figcaption></figure>
+<section id="loja"><div class="wrap"><h2 class="rv">Loja</h2>
+<div class="filters" id="filters">
+<button class="on" data-f="todos">Todos</button><button data-f="quadro">Quadro</button><button data-f="costa">Costa</button><button data-f="onda">Onda</button><button data-f="lentes">Lentes</button>
+</div>
+<div class="grid" id="grid"></div>
 </div></section>
 
-<section><div class="wrap">
-<span class="eyebrow rv">Um dia com a FOCAL</span><h2 class="rv">Pergunta. Ela lembra,<br>responde e antecipa.</h2>
-<div class="dia-linhas">
-<div class="dia-linha rv"><b>00</b><div><h3>“FOCAL, o que tenho na cabeça hoje?”</h3><p>Reunião às 14h30 e a nota da viagem que querias rever. Resumo pronto, sem abrires o telemóvel.</p></div></div>
-<div class="dia-linha rv"><b>01</b><div><h3>“Traduz o que ele acabou de dizer.”</h3><p>“A entrega chega na sexta.” Tradução no teu ouvido, na hora, sem interromper a conversa.</p></div></div>
-<div class="dia-linha rv"><b>02</b><div><h3>“Põe música para o caminho.”</h3><p>A tocar a tua lista da manhã. Som aberto, ouvidos livres para o mundo à volta.</p></div></div>
-<div class="dia-linha rv"><b>03</b><div><h3>“Lembra-me disto amanhã.”</h3><p>Guardado. Lembras-te de tudo sem escrever nada — e apagas quando quiseres.</p></div></div>
-</div></div></section>
-
-<section id="modelos" style="padding-bottom:26px"><div class="wrap">
-<span class="eyebrow rv">Três armações</span><h2 class="rv">O estilo primeiro.<br>A função completa.</h2>
-<p class="sub rv" style="margin:0">Lentes premium, com ou sem graduação. Progressiva, degradê ou fotocromática.</p></div>
-<div class="rail" id="railModelos" style="margin-top:30px"></div></section>
-
-<section class="lentes"><div class="wrap">
-<span class="eyebrow rv">Lentes</span><h2 class="rv">Escolhe a cor<br>do teu olhar.</h2>
-<p class="sub rv" style="margin:0">Toca numa cor e vê a lente mudar.</p>
+<section class="lentes" id="lentes"><div class="wrap"><h2 class="rv">Lentes</h2>
 <div class="lente-stage rv"><img id="lenteImg" data-img="lenteVerde" alt="Lente FOCAL"><p id="lenteNome">Degradê verde</p></div>
 <div class="swatches" id="swatches">
 <button data-lente="lenteVerde" data-nome="Degradê verde" style="background:linear-gradient(180deg,#bcd8cf,#3f6b5e)" aria-label="Verde"></button>
@@ -53,65 +37,17 @@
 <button data-lente="lenteCastanha" data-nome="Degradê castanha" style="background:linear-gradient(180deg,#e0cbb4,#6e4a33)" aria-label="Castanha"></button>
 <button data-lente="lenteRubi" data-nome="Rubi suave" style="background:linear-gradient(180deg,#a34a5e,#4a1420)" aria-label="Rubi"></button>
 <button data-lente="lenteSafira" data-nome="Safira profunda" style="background:linear-gradient(180deg,#2c4a72,#0d1c30)" aria-label="Safira"></button>
-</div></div></section>
-
-<section id="funcoes"><div class="wrap">
-<span class="eyebrow rv">Um mapa vivo da tua mente</span><h2 class="rv">Presente no mundo,<br>sem perder nada.</h2>
-<p class="sub rv" style="margin:0">Notas, reuniões e conversas viram memória pesquisável. Os teus dados ficam privados e sob o teu controlo — apaga tudo quando quiseres.</p>
-<div class="funcs">
-<details class="func rv"><summary>Memória que encontra<span>+</span></summary><div class="corpo">Pergunta o que foi decidido, o que prometeste ou onde leste aquilo. A FOCAL liga os pontos das tuas notas e conversas e responde com contexto.<img data-img="detalhe" alt="Detalhe da armação FOCAL"></div></details>
-<details class="func rv"><summary>Som estéreo, ouvidos livres<span>+</span></summary><div class="corpo">Altifalantes afinados para música rica, chamadas claras e notícias do teu dia — sem tapar os ouvidos nem tirar os óculos.<img data-img="audio" alt="Sistema de som FOCAL"></div></details>
-<details class="func rv"><summary>Assistente em voz alta<span>+</span></summary><div class="corpo">Traduz, resume, lembra e encontra lugares. Conversa natural, respostas úteis, mãos livres o dia inteiro.<img data-img="haste" alt="Haste FOCAL"></div></details>
-<details class="func rv"><summary>Privacidade a sério<span>+</span></summary><div class="corpo">Conversas, memórias e contexto ficam privados. Tu mandas nos teus dados, sem letras pequenas.<img data-img="quadroFumo" alt="Óculos FOCAL Quadro Fumo"></div></details>
 </div>
-<div class="specs-grid rv">
-<div class="spec"><b>Acetato</b><h3>Armação premium</h3><p>Materiais de ótica de moda, feitos para durar e para o uso diário.</p></div>
-<div class="spec"><b>30 g</b><h3>Equilíbrio o dia todo</h3><p>Dois tamanhos de haste, ajuste natural para cada rosto.</p></div>
-<div class="spec"><b>Estéreo</b><h3>Som rico</h3><p>Música e chamadas claras, sem tapar os ouvidos.</p></div>
-<div class="spec"><b>16 h+</b><h3>Bateria</h3><p>Um dia inteiro de uso, carga rápida até 80% em 25 minutos.</p></div>
-</div>
+<p class="specs-linha rv">30 g &nbsp;·&nbsp; Estéreo &nbsp;·&nbsp; 16 h+ &nbsp;·&nbsp; Com ou sem graduação</p>
 </div></section>
 
-<section style="padding-top:6px"><div class="wrap">
-<span class="eyebrow rv">Quem usa</span><h2 class="rv">Olha em frente.</h2>
-<div class="testi">
-<figure class="rv"><img id="testi1" alt="Fotografia de publicidade: mulher negra de perfil com óculos FOCAL"><figcaption>Modelo Quadro</figcaption><blockquote>“É o primeiro produto inteligente que as pessoas elogiam.”</blockquote></figure>
-<figure class="rv"><img id="testi2" alt="Fotografia de publicidade: mulher negra sorrindo com óculos FOCAL"><figcaption>Modelo Costa</figcaption><blockquote>“Apanha coisas que eu provavelmente deixaria passar.”</blockquote></figure>
-</div></div></section>
+<footer><div class="flinks"><a href="#modelos">Modelos</a><a href="#loja">Loja</a><a href="conta.html">Conta</a><a href="chat.html">Chat</a><a href="encomenda.html">Encomenda</a><a href="privacidade.html">Privacidade</a><a href="termos.html">Termos</a></div>
+<p>Pagamento M-Pesa e e-Mola</p><div class="grande">FOCAL</div><p>© 2026 FOCAL</p></footer>
 
-<section style="padding-top:6px"><div class="wrap">
-<span class="eyebrow rv">Graduação</span><h2 class="rv">A tua receita,<br>sem complicação.</h2>
-<div class="steps">
-<div class="step rv"><b>01</b><p><strong>Envia a receita</strong>Na encomenda ou depois, pelo chat.</p></div>
-<div class="step rv"><b>02</b><p><strong>Escolhe a lente</strong>Clara, progressiva, degradê ou fotocromática.</p></div>
-<div class="step rv"><b>03</b><p><strong>Fazemos à medida</strong>Lentes fabricadas e montadas na tua armação.</p></div>
-<div class="step rv"><b>04</b><p><strong>Testado antes de sair</strong>Clareza, conforto e precisão conferidos um a um.</p></div>
-</div></div></section>
-
-<section id="loja" style="padding-top:20px"><div class="wrap">
-<span class="eyebrow rv">Loja</span><h2 class="rv">Modelos e lentes</h2>
-<div class="filters" id="filters">
-<button class="on" data-f="todos">Todos</button><button data-f="quadro">Quadro</button><button data-f="costa">Costa</button><button data-f="onda">Onda</button><button data-f="lentes">Lentes de cor</button>
-</div>
-<div class="grid" id="grid"></div>
-</div></section>
-
-<section class="news"><div class="wrap rv">
-<span class="eyebrow">Novidades</span><h2>Novos modelos, primeiro para ti.</h2>
-<form id="newsForm"><input name="email" type="email" required placeholder="O teu e-mail" aria-label="E-mail"><button class="btn">Entrar</button></form>
-<p id="newsMsg" style="font-size:13.5px;margin-top:14px"></p>
-</div></section>
-
-<footer><div class="logo">FOCAL</div>
-<p>Óculos inteligentes feitos para a tua mente<br>Entrega em todo o país · Pagamento M-Pesa e e-Mola</p>
-<div class="flinks"><a href="#modelos">Modelos</a><a href="#loja">Loja</a><a href="conta.html">Conta</a><a href="chat.html">Chat</a><a href="encomenda.html">Encomenda</a><a href="privacidade.html">Privacidade</a><a href="termos.html">Termos</a></div>
-<div class="grande">FOCAL</div>
-<p>© 2026 FOCAL. Todos os direitos reservados.</p></footer>
-
-<script src="media.js?v=focal8"></script><script src="img-1.js?v=focal8"></script><script src="img-2.js?v=focal8"></script>
-<script src="produtos.js?v=focal8"></script><script src="supabase.js?v=focal8"></script><script src="app.js?v=focal8"></script>
+<script src="media.js?v=focal9"></script><script src="img-1.js?v=focal9"></script><script src="img-2.js?v=focal9"></script>
+<script src="produtos.js?v=focal9"></script><script src="supabase.js?v=focal9"></script><script src="app.js?v=focal9"></script>
 <script>
-heroVideo.poster=PIN.heroPoster;heroVideo.src=PIN.heroVideo;heroVideo.play().catch(function(){});filmeVideo.poster=PIN.heroPoster;filmeVideo.src=PIN.heroVideo;filmeImg.src=PIN.ad1;vidImg.src=PIN.ad3;testi1.src=PIN.ad2;testi2.src=PIN.ad4;
+heroVideo.poster=PIN.heroPoster;heroVideo.src=PIN.heroVideo;heroVideo.play().catch(function(){});filmeImg.src=PIN.ad1;vidImg.src=PIN.ad3;testi1.src=PIN.ad2;testi2.src=PIN.ad4;
 var modelos=['quadro-fumo','costa-mel','onda-preto'];
 railModelos.innerHTML=modelos.map(function(id){var p=PRODUTOS.find(x=>x.id===id);
 return '<article class="modelo"><a class="ph" href="produto.html?id='+p.id+'"><img src="'+IMG[p.img]+'" alt="'+p.nome+'"></a><div class="info"><h3>'+p.nome+'</h3><p>'+p.cor+' · unissexo</p><div class="row"><b>desde '+fmt(p.preco)+'</b><a class="btn small" href="produto.html?id='+p.id+'">Ver</a></div></div></article>';}).join('');
@@ -119,5 +55,4 @@ function render(f){grid.innerHTML=PRODUTOS.filter(p=>f==='todos'||p.cat===f).map
 render('todos');
 filters.querySelectorAll('button').forEach(function(b){b.onclick=function(){filters.querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');render(b.dataset.f);};});
 swatches.querySelectorAll('button').forEach(function(b,i){if(i===0)b.classList.add('on');b.onclick=function(){swatches.querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');lenteImg.style.opacity=0;setTimeout(function(){lenteImg.src=IMG[b.dataset.lente];lenteNome.textContent=b.dataset.nome;lenteImg.style.opacity=1;},220);};});
-newsForm.onsubmit=function(e){e.preventDefault();var em=new FormData(newsForm).get('email');if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)){newsMsg.textContent='Escreve um e-mail válido.';return;}newsMsg.textContent='Obrigado. Vais receber as novidades da FOCAL.';newsForm.reset();};
 </script></body></html>

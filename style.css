@@ -305,3 +305,24 @@ main.pagina{background:radial-gradient(100% 42% at 104% -4%,rgba(122,18,55,.26),
 input,select,textarea,.qty,.bubble.q,.frase img,.vcard video,.vcard img,.func .corpo img{background:#ffffff}
 .filters button,.btn.ghost{background:rgba(255,255,255,.86);backdrop-filter:none}
 section .sub,.frase .dim,.dia-linha p,.func .corpo,.step p,section h2,section h3,.frase p,.dia li,.func button,.news p,.eyebrow{text-shadow:none}
+
+/* ===== focal9: limpar escritas, vender óculos; só menu no topo; nome animado no meio do hero; branco predomina, rosa só um toque ===== */
+header.home{justify-content:flex-start;background:linear-gradient(180deg,rgba(122,18,55,.07),rgba(255,255,255,0));box-shadow:none}
+header.home.solid{background:rgba(255,255,255,.94)}
+.hero{padding:0;background:radial-gradient(90% 30% at 6% -6%,rgba(122,18,55,.12),rgba(255,255,255,0) 70%),radial-gradient(90% 30% at 96% -6%,rgba(122,18,55,.09),rgba(255,255,255,0) 70%),#ffffff}
+.hero-filme{position:relative;max-width:560px}
+.hero-nome{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:.34em;margin:0;font-size:clamp(34px,10vw,58px);font-weight:600;letter-spacing:.1em;color:#141310;text-shadow:0 2px 22px rgba(255,255,255,.95),0 0 6px rgba(255,255,255,.9);pointer-events:none}
+.hero-nome span{opacity:0;transform:translateY(26px);filter:blur(8px);animation:nomeEntra 1.15s cubic-bezier(.2,.8,.2,1) forwards}
+.hero-nome span:nth-child(2){animation-delay:.14s}.hero-nome span:nth-child(3){animation-delay:.28s}.hero-nome span:nth-child(4){animation-delay:.42s}.hero-nome span:nth-child(5){animation-delay:.56s}
+@keyframes nomeEntra{to{opacity:1;transform:none;filter:none}}
+section{padding:52px 0;background:#ffffff}
+section:nth-of-type(2),.lentes,#loja,.news,footer{background:#ffffff}
+.lentes{background:radial-gradient(90% 55% at -10% 10%,rgba(122,18,55,.08),rgba(255,255,255,0) 72%),#ffffff}
+#loja{background:radial-gradient(90% 42% at 110% 2%,rgba(122,18,55,.07),rgba(255,255,255,0) 72%),#ffffff}
+footer{background:radial-gradient(100% 60% at 50% 125%,rgba(122,18,55,.09),rgba(255,255,255,0) 78%),#ffffff;border-top:0;padding-top:44px}
+h2{font-size:clamp(26px,6.4vw,40px);margin:0 0 22px}
+.visual{padding:6px 0 10px}
+.visual .vcard figcaption{display:none}
+.specs-linha{text-align:center;color:var(--mut);font-size:14px;letter-spacing:.08em;margin:34px 0 0}
+#modelos{padding-top:46px}
+#railModelos{margin-top:4px}
